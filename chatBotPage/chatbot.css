@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    background-color: rgb(36, 35, 35);
+}
+
+.sideBar{
+    background-color: rgb(19, 71, 87);
+    width: 18vh;
+    height: 99.88vh;
+}
+
+nav{
+    width: fit-content;
+}
+
+.container{
+    width: 18vh;
+    height: 80vh;
+    overflow-y: scroll;
+}
+
+/* Sidebar logo */
+#logoImg{
+    padding: 0;
+    width: 50px;
+}
+
+.cleanList{
+    padding: 0;
+    align-items: left;
+    list-style: none;
+}
+
+.cleanList a{
+    padding: 7px;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+}
+
+.cleanList a:hover{
+    border-radius: 10px;
+    animation: smoothBorderAni 1s forwards;
+}
+
+.cleanList li{
+    overflow-x: hidden;
+    white-space: nowrap;
+    padding: 10px;
+}
+
+@keyframes smoothBorderAni {
+    0%{
+        background-color:rgb(35, 88, 109);
+    }
+    100%{
+        background-color:rgb(24, 49, 59);
+    }
+}
+
+/* Scrollbar styling */
+.container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.container::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background-color: #6b6b6b;
+    border-radius: 10px;
+}
+
+.container::-webkit-scrollbar-thumb:hover {
+    background-color: #000000;
+}
+
+/* Top nav */
+.topNav{
+    padding: 5px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+#closeTab{
+    width: 30px;
+    height: 30px;
+}
+
+.account{
+    margin-left: .1%;
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 18vh;
+}
+
+.account img{
+    width: 50px;
+}
+
+.account img:hover{
+    cursor: pointer;
+}
+
+.account p{
+    color: rgb(0, 0, 0);
+}
+
+.account p:hover{
+    cursor: default;
+}
+
+/* MAIN CHAT AREA */
+.chatbot-conversation{
+    position: absolute;
+    left: 31%;
+    margin: 0% auto;
+    height: 68.7vh;
+    width: 82.15vh;
+}
+
+.chatbot-conversation p{
+    padding: 10px 25px;
+    font-size: 22px;
+    color: white;
+}
+
+/* USER MESSAGE ROW ----------------------*/
+.userInputChat-conversation{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 10px;
+
+    width: 100%;
+    height: auto;
+
+    background-color: rgba(100, 100, 100, 0.15);
+    border-radius: 100px;
+    padding: 8px 12px;
+    gap: 10px;
+}
+
+.textUserInput{
+    display: flex;
+    justify-content: right;
+    flex: 0 1 70%;
+    max-width: 41.38%;
+    min-width: 0; /* wrap */
+    /* border: 1px solid black; */
+    margin: 20px;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* AI MESSAGE ROW ------------------------*/
+.chatbot-input{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+
+    width: 100%;
+    height: auto;
+
+    background-color: rgba(61, 61, 61, 0.2);
+    border-radius: 100px;
+    padding: 8px 12px;
+    gap: 10px;
+}
+
+.textChatBot{
+    display: block;
+    flex: 0 1 70%;
+    max-width: 45.5%;
+    min-width: 0;  /* 🔥 fixes overflow, allows wrapping */
+/* border: 1px solid black; */
+    margin: 20px;
+
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* CENTER AVATARS FOR BOTH SIDES */
+.chatbot-input img,
+.userInputChat-conversation img{
+    align-self: center;
+}
+
+/* AVATAR IMAGES */
+.chatbotImages{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex: 0 0 auto;
+    object-fit: cover;
+    position: static;
+}
+
+#robotImg{
+    width: 35px;
+    height: 35px;
+}
+
+#personImg{
+    width: 45px;
+    height: 45px;
+}
+
+/* INPUT AREA */
+.entry{
+    display: flex;
+    align-items: center;
+    top: 80.8%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+    margin: 0 auto;
+    padding: 24px 65px;
+    position: absolute;
+}
+
+#userInputChatBot{
+    background-color: rgb(53, 52, 52);
+    border: none;
+    box-shadow: 0 0 39px rgba(0, 0, 0, 1);
+    font-size: 20px;
+    padding: 14px;
+    border-radius: 100px;
+    width: 70vh;
+    height: 1.8vh;
+    outline: none;
+    color: white;
+}
+
+#chatbot-sendBtn{
+    background-color: white;
+    box-shadow: 0 0 39px rgba(0, 0, 0, 1);
+    border-radius: 100px;
+    margin-left: 2%;
+    position: absolute;
+    right: 0;
+    width: 50px;
+    height: 50px;
+}
